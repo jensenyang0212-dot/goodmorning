@@ -127,7 +127,7 @@ print("網址為:",cloud_url)
 
 ## line 發送訊息設定--begin
 
-CHANNEL_ACCESS_TOKEN = "FzazWAlVtQ4+OXVxhEb65eLBcJrpPW8akHTmLme5lJvAiG1aNZMv7jq9/scCIqlteN5S7SktM79uH7FuvgbZB5sNL9KGcDCfTnPFNrCGpqMfa6ceG6M7HSepVzp035I3P+PHjjQiE/c9AmaS/61+oQdB04t89/1O/w1cDnyilFU="
+CHANNEL_ACCESS_TOKEN = os.environ.get("LINE_CHANNEL_ACCESS_TOKEN")
 # USER_ID = "Uf51ffd305ce026921198cca620f8b554"
 headers = {
     "Content-Type": "application/json",
